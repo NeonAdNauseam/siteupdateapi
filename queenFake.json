@@ -1,0 +1,18 @@
+{
+  "id": "milk-n-toast",
+  "title": "Milk n Toast — Card Game",
+  "url": "https://example.com/milk-n-toast",
+  "category": "Game Design",
+  "accent": "magenta",
+  "summary": "Print-n-play prototype, UX flows",
+  "tags": ["Systems", "Prototyping", "Balancing"],
+  "icon": "carton",
+  "images": [],
+  "links": [
+    {"label": "Overview", "href": "https://example.com/milk-n-toast"},
+    {"label": "Rules PDF", "href": "https://example.com/milk-n-toast/rules.pdf"}
+  ],
+  "metrics": {
+    "year": 2025
+  }
+}
