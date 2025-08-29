@@ -3,46 +3,6 @@
   "updated_at": "2025-08-29T00:00:00Z",
   "items": [
     {
-      "id": "milk-n-toast",
-      "title": "Milk n Toast — Card Game",
-      "url": "https://example.com/milk-n-toast",
-      "category": "Game Design",
-      "accent": "magenta",
-      "summary": "Print-n-play prototype, UX flows",
-      "tags": ["Systems", "Prototyping", "Balancing"],
-      "icon": "carton"
-    },
-    {
-      "id": "konbini-astro",
-      "title": "Konbini Portfolio (Astro)",
-      "url": "https://example.com/konbini-astro",
-      "category": "Front-End",
-      "accent": "blue",
-      "summary": "3D cube, layered parallax",
-      "tags": ["Astro", "CSS", "Interaction"],
-      "icon": "store"
-    },
-    {
-      "id": "eudaimania",
-      "title": "Eudaimania — RimWorld Ideology",
-      "url": "https://example.com/eudaimania",
-      "category": "Narrative Systems",
-      "accent": "green",
-      "summary": "Ethics, player psych, tuning",
-      "tags": ["Narrative", "Design Doc"],
-      "icon": "leaf"
-    },
-    {
-      "id": "lofi-cat-identity",
-      "title": "Lo-fi Cat Identity",
-      "url": "https://example.com/lofi-cat",
-      "category": "Brand",
-      "accent": "lemon",
-      "summary": "Mascot, palette, micro-motion",
-      "tags": ["Branding", "SVG"],
-      "icon": "cat"
-    },
-    {
       "id": "deepfake-motion",
       "title": "Deepfake: Motion Graphics",
       "url": "https://example.com/deepfake-video",
@@ -51,6 +11,36 @@
       "summary": "After Effects + typographic beats",
       "tags": ["Video", "Type"],
       "icon": "film"
+    },
+        {
+      "id": "Mint Steet Massacre",
+      "title": "Mint Street Massacre Boardgame",
+      "url": "https://example.com/deepfake-video",
+      "category": "Motion",
+      "accent": "orange",
+      "summary": "After Effects + typographic beats",
+      "tags": ["Video", "Type"],
+      "icon": "cat"
+    },
+            {
+      "id": "Mindfulness Dashboard",
+      "title": "Fuck Edward Bernays",
+      "url": "https://example.com/deepfake-video",
+      "category": "Motion",
+      "accent": "orange",
+      "summary": "After Effects + typographic beats",
+      "tags": ["Video", "Type"],
+      "icon": "cat"
+    },
+                {
+      "id": "Mintstreet Parallax",
+      "title": "Mintstreet Parallax Scroll",
+      "url": "https://example.com/deepfake-video",
+      "category": "Motion",
+      "accent": "orange",
+      "summary": "After Effects + typographic beats",
+      "tags": ["Video", "Type"],
+      "icon": "cat"
     }
   ]
 }
